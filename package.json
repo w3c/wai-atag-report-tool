@@ -2,7 +2,7 @@
   "name": "atag-report-tool",
   "version": "0.6.0",
   "devDependencies": {
-    "@babel/core": "^7.0.0",
+    "@babel/core": "^7.29.17",
     "@babel/plugin-syntax-dynamic-import": "^7.0.0",
     "@babel/plugin-transform-runtime": "^7.0.0",
     "@babel/preset-env": "^7.0.0",
